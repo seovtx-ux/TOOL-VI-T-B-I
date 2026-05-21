@@ -1,0 +1,6 @@
+{
+  "name": "SEO Article Writer",
+  "description": "A smart, automated SEO article writing tool that requires only keywords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
